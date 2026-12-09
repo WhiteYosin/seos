@@ -4,7 +4,7 @@
     "IP": "192.168.100.210",
     "Port": 7777,
     "NumPlayers": 0,
-    "MaxPlayers": 8,
+    "MaxPlayers": 60,
     "SessionIsPve": true,
     "DayTime": "12:00",
     "LastUpdated": 1796802339,
