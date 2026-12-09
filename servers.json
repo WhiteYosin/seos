@@ -13,6 +13,6 @@
     "BuildId": 193,
     "HasPassword": false,
     "Region": "NA",
-    "ClusterId": "{\"ClusterID\":\"ark\",\"NumReservedSlots\":0,\"NumReservedPlayers\":0,\"MODE\":\"\",\"DIFFICULTY\":\"\",\"NITRADO\":\"0\",\"REGION\":\"\"}"
+    "ClusterId": "{\"ClusterID\":\"ark\",\"NumReservedSlots\":0,\"NumReservedPlayers\":0,\"MODE\":\"\",\"DIFFICULTY\":\"\",\"NITRADO\":\"0\",\"REGION\":\"\",\"HasPassword\":false}"
   }
 ]
