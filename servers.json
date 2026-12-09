@@ -14,53 +14,5 @@
     "HasPassword": false,
     "Region": "EU",
     "ClusterId": "{\"ClusterID\":\"EU\",\"NumReservedSlots\":0,\"NumReservedPlayers\":0,\"MODE\":\"PvE\",\"DIFFICULTY\":\"Normal\",\"NITRADO\":\"0\",\"REGION\":\"EU\"}"
-  },
-  {
-    "Name": "Seos World",
-    "IP": "192.168.100.210",
-    "Port": 7777,
-    "NumPlayers": 0,
-    "MaxPlayers": 8,
-    "SessionIsPve": true,
-    "DayTime": "12:00",
-    "LastUpdated": 1796802339,
-    "NPSessionId": "",
-    "NPEnvironment": "public",
-    "BuildId": 193,
-    "HasPassword": false,
-    "Region": "NA",
-    "ClusterId": "{\"ClusterID\":\"NA\",\"NumReservedSlots\":0,\"NumReservedPlayers\":0,\"MODE\":\"PvE\",\"DIFFICULTY\":\"Normal\",\"NITRADO\":\"0\",\"REGION\":\"NA\"}"
-  },
-  {
-    "Name": "Seos World",
-    "IP": "192.168.100.210",
-    "Port": 7777,
-    "NumPlayers": 0,
-    "MaxPlayers": 8,
-    "SessionIsPve": true,
-    "DayTime": "12:00",
-    "LastUpdated": 1796802339,
-    "NPSessionId": "",
-    "NPEnvironment": "public",
-    "BuildId": 193,
-    "HasPassword": false,
-    "Region": "Asia",
-    "ClusterId": "{\"ClusterID\":\"Asia\",\"NumReservedSlots\":0,\"NumReservedPlayers\":0,\"MODE\":\"PvE\",\"DIFFICULTY\":\"Normal\",\"NITRADO\":\"0\",\"REGION\":\"Asia\"}"
-  },
-  {
-    "Name": "Seos World",
-    "IP": "192.168.100.210",
-    "Port": 7777,
-    "NumPlayers": 0,
-    "MaxPlayers": 8,
-    "SessionIsPve": true,
-    "DayTime": "12:00",
-    "LastUpdated": 1796802339,
-    "NPSessionId": "",
-    "NPEnvironment": "public",
-    "BuildId": 193,
-    "HasPassword": false,
-    "Region": "ANZ",
-    "ClusterId": "{\"ClusterID\":\"ANZ\",\"NumReservedSlots\":0,\"NumReservedPlayers\":0,\"MODE\":\"PvE\",\"DIFFICULTY\":\"Normal\",\"NITRADO\":\"0\",\"REGION\":\"ANZ\"}"
   }
 ]
