@@ -13,6 +13,6 @@
     "BuildId": 193,
     "HasPassword": false,
     "Region": "EU Europe NA Asia ANZ",
-    "ClusterId": "{\"ClusterID\":\"seos\",\"NumReservedSlots\":0,\"NumReservedPlayers\":0,\"MODE\":\"PvE\",\"DIFFICULTY\":\"Normal\",\"NITRADO\":\"0\",\"REGION\":\"EU Europe NA Asia ANZ\"}"
+    "ClusterId": "{\"ClusterID\":\"\",\"NumReservedSlots\":0,\"NumReservedPlayers\":0,\"MODE\":\"PvE\",\"DIFFICULTY\":\"Normal\",\"NITRADO\":\"0\",\"REGION\":\"EU Europe NA Asia ANZ\"}"
   }
 ]
